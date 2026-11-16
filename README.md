@@ -1,2 +1,8 @@
-# P5-empty-project
-This repository is the starting point of the assignments given in the course [Computergrafica per l'Information Design](https://www11.ceda.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=834257&lang=IT&__pj0=0&__pj1=9c10fe379e96db59d55d49b6b4252c5e).
+# Esercitazione 4 — I fiumi più lunghi del mondo
+
+Due pagine sullo stesso dataset dei fiumi:
+
+- `index.html` — visione d'insieme: un glifo per ogni fiume, diviso per continente. Click su un fiume per aprire il dettaglio.
+- `detail.html?id=…` — visione di dettaglio: il fiume scelto in grande, con la scala dei km, la temperatura minima, media e massima, la classe di portata e di affluenti. Tutti i fiumi usano la stessa scala, quindi si possono confrontare passando da uno all'altro con i pulsanti in alto.
+
+Il codice in comune tra le due pagine (caricamento dati, classi, disegno del fiume) è in `common.js`.
